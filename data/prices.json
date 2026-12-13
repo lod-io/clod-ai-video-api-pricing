@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "last_verified": "2026-12-14",
+  "currency": "USD",
+  "notes": "Public list prices checked against each provider's pricing page or official model docs. All per-second values assume text-to-video or image-to-video without reference-video input unless noted.",
+  "models": {
+    "veo-3.1": [
+      {
+        "provider": "Google Vertex AI",
+        "official": true,
+        "variant": "Veo 3.1 (with audio)",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.40, "1080p": 0.40, "4k": 0.60 },
+        "usd_per_sec_no_audio": { "720p": 0.20, "1080p": 0.20, "4k": 0.40 },
+        "est_5s_usd": { "720p": 2.00, "1080p": 2.00 },
+        "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+      },
+      {
+        "provider": "Google Vertex AI",
+        "official": true,
+        "variant": "Veo 3.1 Fast (with audio)",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.10, "1080p": 0.12, "4k": 0.30 },
+        "est_5s_usd": { "720p": 0.50, "1080p": 0.60 },
+        "source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+      },
+      {
+        "provider": "APIKO",
+        "official": false,
+        "variant": "Veo 3.1 Fast (with audio)",
+        "billing_unit": "per_clip_8s",
+        "usd_per_clip": 0.23,
+        "clip_seconds": 8,
+        "usd_per_sec": { "720p": 0.02875 },
+        "source": "https://apiko.app/models/veo-3.1-fast"
+      },
+      {
+        "provider": "fal.ai",
+        "official": false,
+        "variant": "Veo 3.1 Standard",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.40, "1080p": 0.40, "4k": 0.60 },
+        "usd_per_sec_no_audio": { "720p": 0.20, "1080p": 0.20, "4k": 0.40 },
+        "est_5s_usd": { "720p": 2.00, "1080p": 2.00 },
+        "source": "https://fal.ai/models/fal-ai/veo3.1"
+      },
+      {
+        "provider": "Runway Dev API",
+        "official": false,
+        "variant": "Veo 3.1 / Veo 3.1 Fast",
+        "billing_unit": "credits_per_second",
+        "usd_per_sec": { "veo3.1_audio": 0.40, "veo3.1_no_audio": 0.20, "veo3.1_fast_audio": 0.15, "veo3.1_fast_no_audio": 0.10 },
+        "source": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      {
+        "provider": "Runware",
+        "official": false,
+        "variant": "Veo 3.1 / Veo 3.1 Fast",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "veo3.1_from": 0.20, "veo3.1_fast_min": 0.08, "veo3.1_fast_max": 0.10, "veo3.1_lite_from": 0.03 },
+        "source": "https://runware.ai/pricing"
+      },
+      {
+        "provider": "WaveSpeedAI",
+        "official": false,
+        "variant": "Veo 3.1 / Veo 3.1 Fast",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "veo3.1_from": 0.20, "veo3.1_fast_min": 0.08, "veo3.1_fast_max": 0.10 },
+        "source": "https://wavespeed.ai/"
+      }
+    ],
+    "wan-3.0-standard": [
+      {
+        "provider": "APIKO",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.03, "720p": 0.06, "1080p": 0.12 },
+        "est_5s_usd": { "720p": 0.30, "1080p": 0.60 },
+        "source": "https://apiko.app/models/wan3.0-text-to-video"
+      },
+      {
+        "provider": "EvoLink",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.038, "720p": 0.075, "1080p": 0.15 },
+        "est_5s_usd": { "720p": 0.375, "1080p": 0.75 },
+        "source": "https://evolink.ai/wan-3-0"
+      },
+      {
+        "provider": "Kie.ai",
+        "official": false,
+        "billing_unit": "credits_per_second",
+        "usd_per_sec": { "480p": 0.04, "720p": 0.08, "1080p": 0.16 },
+        "est_5s_usd": { "720p": 0.40, "1080p": 0.80 },
+        "source": "https://kie.ai/wan3.0-video"
+      },
+      {
+        "provider": "WaveSpeedAI",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.045, "720p": 0.09, "1080p": 0.18 },
+        "est_5s_usd": { "720p": 0.45, "1080p": 0.90 },
+        "note": "Includes 10% on-page promo (list $0.05 / $0.10 / $0.20).",
+        "source": "https://wavespeed.ai/models/alibaba/wan-3.0/text-to-video"
+      },
+      {
+        "provider": "Alibaba Cloud Model Studio",
+        "official": true,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.05, "720p": 0.10, "1080p": 0.20 },
+        "est_5s_usd": { "720p": 0.50, "1080p": 1.00 },
+        "note": "Singapore / International list price.",
+        "source": "https://www.alibabacloud.com/help/en/model-studio/wan3-0-video"
+      },
+      {
+        "provider": "fal.ai",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.05, "720p": 0.10, "1080p": 0.20 },
+        "est_5s_usd": { "720p": 0.50, "1080p": 1.00 },
+        "source": "https://fal.ai/models/alibaba/wan-3.0/text-to-video"
+      },
+      {
+        "provider": "OpenRouter",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.05, "720p": 0.10, "1080p": 0.20 },
+        "est_5s_usd": { "720p": 0.50, "1080p": 1.00 },
+        "source": "https://openrouter.ai/alibaba/wan-3.0"
+      },
+      {
+        "provider": "Runware",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.05, "720p": 0.10, "1080p": 0.20 },
+        "est_5s_usd": { "720p": 0.50, "1080p": 1.00 },
+        "source": "https://runware.ai/pricing"
+      }
+    ],
+    "wan-3.0-prime": [
+      {
+        "provider": "APIKO",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.0544, "720p": 0.112, "1080p": 0.224 },
+        "est_5s_usd": { "720p": 0.56, "1080p": 1.12 },
+        "source": "https://apiko.app/models/wan3.0-prime-text-to-video"
+      },
+      {
+        "provider": "EvoLink",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.058, "720p": 0.12, "1080p": 0.239 },
+        "est_5s_usd": { "720p": 0.60, "1080p": 1.195 },
+        "source": "https://evolink.ai/wan-3-0-prime"
+      },
+      {
+        "provider": "Kie.ai",
+        "official": false,
+        "billing_unit": "credits_per_second",
+        "usd_per_sec": { "480p": 0.0612, "720p": 0.126, "1080p": 0.252 },
+        "est_5s_usd": { "720p": 0.63, "1080p": 1.26 },
+        "source": "https://kie.ai/wan3.0-video-prime"
+      },
+      {
+        "provider": "Alibaba Cloud Model Studio",
+        "official": true,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.068, "720p": 0.14, "1080p": 0.28 },
+        "est_5s_usd": { "720p": 0.70, "1080p": 1.40 },
+        "source": "https://www.alibabacloud.com/help/en/model-studio/wan3-0-video-prime"
+      }
+    ],
+    "seedance-2.5": [
+      {
+        "provider": "APIKO",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.116, "720p": 0.215, "1080p": 0.495 },
+        "est_5s_usd": { "720p": 1.075, "1080p": 2.475 },
+        "source": "https://apiko.app/models/seedance-2.5"
+      },
+      {
+        "provider": "BytePlus ModelArk",
+        "official": true,
+        "billing_unit": "per_token_converted",
+        "usd_per_sec": { "480p": 0.1075, "720p": 0.2311, "1080p": 0.5686, "4k": 0.9137 },
+        "est_5s_usd": { "720p": 1.1555, "1080p": 2.843 },
+        "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106"
+      },
+      {
+        "provider": "OpenRouter",
+        "official": false,
+        "billing_unit": "per_token_converted",
+        "usd_per_sec": { "480p": 0.1075, "720p": 0.2311, "1080p": 0.5686 },
+        "est_5s_usd": { "720p": 1.1555, "1080p": 2.843 },
+        "source": "https://openrouter.ai/bytedance/seedance-2.5"
+      },
+      {
+        "provider": "Replicate",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.1028, "720p": 0.2312, "4k": 1.10 },
+        "est_5s_usd": { "720p": 1.156 },
+        "source": "https://replicate.com/bytedance/seedance-2.5"
+      },
+      {
+        "provider": "EvoLink",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.138, "720p": 0.296, "1080p": 0.739, "4k": 1.182 },
+        "est_5s_usd": { "720p": 1.48, "1080p": 3.695 },
+        "source": "https://evolink.ai/seedance-2-5"
+      },
+      {
+        "provider": "Kie.ai",
+        "official": false,
+        "billing_unit": "credits_per_second",
+        "usd_per_sec": { "480p": 0.14, "720p": 0.315, "1080p": 0.79, "4k": 1.255 },
+        "est_5s_usd": { "720p": 1.575, "1080p": 3.95 },
+        "source": "https://kie.ai/seedance-2-5"
+      },
+      {
+        "provider": "WaveSpeedAI",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.162, "720p": 0.324, "1080p": 0.81, "4k": 1.62 },
+        "est_5s_usd": { "720p": 1.62, "1080p": 4.05 },
+        "source": "https://wavespeed.ai/models/bytedance/seedance-2.5/text-to-video"
+      },
+      {
+        "provider": "fal.ai",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.2205, "720p": 0.473, "1080p": 1.164 },
+        "est_5s_usd": { "720p": 2.365, "1080p": 5.82 },
+        "source": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video"
+      }
+    ],
+    "seedance-2.0": [
+      {
+        "provider": "APIKO",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.08, "720p": 0.141, "1080p": 0.328 },
+        "est_5s_usd": { "720p": 0.705, "1080p": 1.64 },
+        "source": "https://apiko.app/models/seedance-2.0"
+      },
+      {
+        "provider": "BytePlus ModelArk",
+        "official": true,
+        "billing_unit": "per_token_converted",
+        "usd_per_sec": { "480p": 0.0703, "720p": 0.1512, "1080p": 0.3742, "4k": 0.7776 },
+        "est_5s_usd": { "720p": 0.756, "1080p": 1.871 },
+        "source": "https://docs.byteplus.com/en/docs/ModelArk/1544106"
+      },
+      {
+        "provider": "Replicate",
+        "official": false,
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.08, "720p": 0.18, "1080p": 0.45, "4k": 1.0 },
+        "est_5s_usd": { "720p": 0.90, "1080p": 2.25 },
+        "source": "https://replicate.com/bytedance/seedance-2.0"
+      },
+      {
+        "provider": "Kie.ai",
+        "official": false,
+        "billing_unit": "credits_per_second",
+        "usd_per_sec": { "480p": 0.095, "720p": 0.205, "1080p": 0.51 },
+        "est_5s_usd": { "720p": 1.025, "1080p": 2.55 },
+        "source": "https://kie.ai/seedance-2-0"
+      },
+      {
+        "provider": "fal.ai",
+        "official": false,
+        "billing_unit": "per_token_converted",
+        "usd_per_sec": { "480p": 0.1442, "720p": 0.3034, "1080p": 0.682 },
+        "est_5s_usd": { "720p": 1.517, "1080p": 3.41 },
+        "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video"
+      }
+    ],
+    "kling": [
+      {
+        "provider": "Kling AI",
+        "official": true,
+        "variant": "Kling 4.0",
+        "billing_unit": "units_per_second",
+        "usd_per_sec": { "720p": 0.157, "1080p": 0.235 },
+        "est_5s_usd": { "720p": 0.785, "1080p": 1.175 },
+        "note": "1.0 unit/s (720p), 1.5 units/s (1080p), 3.5 units/s (4K); Flash 720p is 0.6 units/s (~$0.094/s).",
+        "source": "https://kling.ai/dev/pricing"
+      },
+      {
+        "provider": "APIKO",
+        "official": false,
+        "variant": "Kling 4.0",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "720p": 0.156, "1080p": 0.234 },
+        "est_5s_usd": { "720p": 0.78, "1080p": 1.17 },
+        "note": "Kling 4.0 Flash (720p) is $0.1114/s.",
+        "source": "https://apiko.app/models/kling-4.0"
+      },
+      {
+        "provider": "Runway Dev API",
+        "official": false,
+        "variant": "Kling 4.0 Flash / Kling 3.0",
+        "billing_unit": "credits_per_second",
+        "usd_per_sec": { "kling4_flash_720p": 0.094, "kling3_std_no_audio": 0.09, "kling3_pro_no_audio": 0.12, "kling3_pro_audio": 0.17 },
+        "source": "https://docs.dev.runwayml.com/guides/pricing/"
+      },
+      {
+        "provider": "Kie.ai",
+        "official": false,
+        "variant": "Kling 3.0 / O3",
+        "billing_unit": "credits_per_second",
+        "usd_per_sec": { "720p_no_audio": 0.0755, "720p_audio": 0.1135, "1080p_no_audio": 0.101, "4k": 0.3775 },
+        "source": "https://kie.ai/pricing"
+      },
+      {
+        "provider": "fal.ai",
+        "official": false,
+        "variant": "Kling v2.6 / O3",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "v2.6_no_audio": 0.07, "v2.6_audio": 0.14, "o3_4k": 0.42 },
+        "source": "https://fal.ai/models"
+      }
+    ],
+    "hailuo-minimax-h3": [
+      {
+        "provider": "MiniMax",
+        "official": true,
+        "variant": "MiniMax-H3",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "768p": 0.08, "2k": 0.13 },
+        "est_5s_usd": { "768p": 0.40 },
+        "source": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      {
+        "provider": "MiniMax",
+        "official": true,
+        "variant": "MiniMax-H3-Highspeed",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.04, "768p": 0.06 },
+        "est_5s_usd": { "768p": 0.30 },
+        "source": "https://platform.minimax.io/docs/guides/pricing-paygo"
+      },
+      {
+        "provider": "Replicate",
+        "official": false,
+        "variant": "MiniMax H3 Lite / Highspeed",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "lite_480p": 0.0125, "lite_768p": 0.02, "highspeed_768p": 0.03 },
+        "source": "https://replicate.com/minimax/h3-lite"
+      },
+      {
+        "provider": "fal.ai",
+        "official": false,
+        "variant": "MiniMax H3 Max Turbo",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.025, "768p": 0.04 },
+        "est_5s_usd": { "768p": 0.20 },
+        "source": "https://fal.ai/models"
+      },
+      {
+        "provider": "APIKO",
+        "official": false,
+        "variant": "MiniMax H3 Max Turbo",
+        "billing_unit": "per_second",
+        "usd_per_sec": { "480p": 0.0375, "768p": 0.06 },
+        "est_5s_usd": { "768p": 0.30 },
+        "source": "https://apiko.app/models/minimax-h3-max-turbo"
+      }
+    ]
+  }
+}
